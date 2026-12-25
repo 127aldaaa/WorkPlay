@@ -1,4 +1,4 @@
-# WorkPlay 2.0 — Chocolate Pink 3D Career Lab
+# WorkPlay - 3D Career Lab
 
 WorkPlay adalah prototipe web eksplorasi karier yang mengikuti alur proyek: asesmen preferensi awal, pemilihan trek profesi, simulasi studi kasus, pencatatan log interaksi, penilaian performa, analisis skill gap, dan rekomendasi materi.
 
