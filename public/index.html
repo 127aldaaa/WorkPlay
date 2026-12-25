@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b0d0b" />
+    <meta
+      name="description"
+      content="WorkPlay — eksplorasi karier melalui asesmen preferensi, simulasi profesi interaktif 3D, pemetaan kompetensi, dan rekomendasi pembelajaran."
+    />
+    <title>WorkPlay — Explore Your Potential</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Aturan visual utama ada di public/style.css. -->
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Header: menu dan informasi akun diisi oleh public/app.js. -->
+    <header class="topbar">
+      <a class="brand" href="#" data-page="home" aria-label="WorkPlay beranda">
+        <img
+          class="brand-mark"
+          src="/assets/workplay-mark.svg"
+          alt="Logo WorkPlay"
+        />
+        work<span>play</span>
+      </a>
+      <nav id="nav" aria-label="Navigasi utama"></nav>
+      <div id="authArea"></div>
+    </header>
+    <!-- Konten halaman berubah sesuai navigasi yang dipilih pengguna. -->
+    <main id="app" tabindex="-1">
+      <div class="loading">Menyiapkan WorkPlay…</div>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <!-- Logika halaman, asesmen, simulasi, dan laporan ada di public/app.js. -->
+    <script src="/app.js"></script>
+  </body>
+</html>
